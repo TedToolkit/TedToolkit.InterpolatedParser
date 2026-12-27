@@ -150,4 +150,4 @@ InterpolatedParserSettings.AddParserCreator(new MyCreator());
 
 ## License
 
-LGPL-3.0 — see [COPYING](https://github.com/TedToolkit/TedToolkit.InterpolatedParser/blob/development/COPYING) and [COPYING.LESSER](https://github.com/TedToolkit/TedToolkit.InterpolatedParser/blob/development/COPYING.LESSER).
+MIT.
