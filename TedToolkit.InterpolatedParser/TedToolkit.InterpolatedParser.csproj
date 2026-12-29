@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <Import Project="CodeAnalysis.props" Sdk="TedToolkit.Build.Sdk"/>
   <Import Project="NugetPackage.props" Sdk="TedToolkit.Build.Sdk"/>
@@ -8,8 +8,9 @@
   </PropertyGroup>
   
   <PropertyGroup>
-    <Title>Interpolated Parser</Title>
-    <Description>Interpolated Parser</Description>
+    <Title>TedToolkit.InterpolatedParser</Title>
+    <Description>String parser for .NET using C# interpolated string syntax and ref struct handlers to extract typed values, collections, enums, and regex matches.</Description>
+    <PackageTags>parser;interpolated-string;span;regex;string-parsing;performance</PackageTags>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <NoWarn>$(NoWarn);AD0001</NoWarn>
   </PropertyGroup>
