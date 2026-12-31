@@ -1,7 +1,7 @@
 # TedToolkit.InterpolatedParser
 
 [![NuGet](https://img.shields.io/nuget/v/TedToolkit.InterpolatedParser)](https://www.nuget.org/packages/TedToolkit.InterpolatedParser)
-[![License: LGPL-3.0](https://img.shields.io/badge/License-LGPL--3.0-blue.svg)](COPYING.LESSER)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 A .NET library that parses strings using C# interpolated string syntax — extract typed values from text by writing the pattern as an interpolated string.
 
@@ -106,4 +106,4 @@ Build/                                  # CI/CD pipeline (ModularPipelines)
 
 ## License
 
-This project is licensed under the [GNU Lesser General Public License v3.0](COPYING.LESSER).
+This project is licensed under the [MIT License](LICENSE).

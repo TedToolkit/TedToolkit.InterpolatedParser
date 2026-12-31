@@ -1,12 +1,16 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
-  <Import Project="..\externals\TedToolkit\props\CodeAnalysis.props"/>
-  <Import Project="..\externals\TedToolkit\props\NugetPackage.props"/>
-  <Import Project="..\externals\TedToolkit\props\AlmostAllFrameworks.props"/>
+  <Import Project="CodeAnalysis.props" Sdk="TedToolkit.Build.Sdk"/>
+  <Import Project="NugetPackage.props" Sdk="TedToolkit.Build.Sdk"/>
+  <Import Project="AlmostAllFrameworks.props" Sdk="TedToolkit.Build.Sdk"/>
+  <PropertyGroup>
+    <TargetFrameworks>$(TargetFrameworks);net11.0</TargetFrameworks>
+  </PropertyGroup>
   
   <PropertyGroup>
-    <Title>Interpolated Parser</Title>
-    <Description>Interpolated Parser</Description>
+    <Title>TedToolkit.InterpolatedParser</Title>
+    <Description>String parser for .NET using C# interpolated string syntax and ref struct handlers to extract typed values, collections, enums, and regex matches.</Description>
+    <PackageTags>parser;interpolated-string;span;regex;string-parsing;performance</PackageTags>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <NoWarn>$(NoWarn);AD0001</NoWarn>
   </PropertyGroup>
